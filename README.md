@@ -41,3 +41,7 @@ This repository is the public website, live at [reman.space](https://reman.space
 Plain HTML, CSS and a little JavaScript (`index.html`, `product.html`,
 `contact.html`, `site.js`, `styles.css`) with a light/dark theme, served by
 GitHub Pages with the custom domain in `CNAME`.
+
+## Contributors
+
+[lucakane246](https://github.com/lucakane246) and [robertwelles](https://github.com/robertwelles).
